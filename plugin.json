@@ -1,0 +1,17 @@
+{
+  "name": "str-saas-cogs-gross-margin-audit",
+  "displayName": "Separating SaaS COGS vs OpEx to Accurately Measure Gross Margin (Tách bạch giá vốn SaaS (COGS) và chi phí vận hành (OpEx) đo biên gộp chuẩn)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/str-saas-cogs-gross-margin-audit",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Separating SaaS COGS vs OpEx to Accurately Measure Gross Margin | Tách bạch giá vốn SaaS (COGS) và chi phí vận hành (OpEx) đo biên gộp chuẩn - Rà soát phân loại hệ thống tài khoản kế",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply str-saas-cogs-gross-margin-audit (Tách bạch giá vốn SaaS (COGS) và chi phí vận hành (OpEx) đo biên gộp chuẩn) to my current task",
+    "Validate inputs and checklist for str-saas-cogs-gross-margin-audit"
+  ]
+}
